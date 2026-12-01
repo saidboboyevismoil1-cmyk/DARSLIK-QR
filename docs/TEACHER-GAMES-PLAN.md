@@ -51,8 +51,11 @@ Bu repoda (`server/game`, `public/play.html`, `public/js/play.js`, `public/teach
 ## 5. Muvaffaqiyat o'lchovi
 O'yinni boshlash ≤ 3 bosish va ≤ 1 daqiqa (savollar tayyor bo'lsa); AI bilan 10 savolli o'yin ≤ 5 daqiqa; 60 talaba bir vaqtda tashqi serverda uzilishsiz; arzon Android'da yuklanish ≤ 3 s; o'qituvchi 2-darsda qaytib o'ynaydi (qo'llab-quvvatlash so'rovlari kam).
 
-## 6. Hal qilinishi kerak (sizdan)
-1. **Asos kod:** production nusxa (`edufocus-code.tgz`) asos bo'ladimi? (tavsiya: ha — u yerda o'yin, AI, billing bor.)
-2. **Auditoriya:** universitet/kollej yoki maktab? (ball, uslub, til va qiyinlikka ta'sir qiladi.)
-3. **Birinchi o'yinlar:** 2-bosqichdagi qaysi 2 tasi? (tavsiya: «Poyga» va «Xazina».)
-4. **Pullik qism:** billing/AI narxi qanday bo'lsin (hozir kodda bor)?
+## 6. Qarorlar (tasdiqlangan) va ochiq savollar
+**Tasdiqlandi:**
+- Auditoriya: **universitet va kollej**.
+- 2-bosqichdagi o'yinlar: **Poyga**, **Xazina**, **Qal'a himoyasi**; shuningdek **o'z tezligida (uy vazifasi)** rejimi.
+- O'qituvchi tomonida dars bloklash/davomat nazorati yo'q; ro'yxatdan o'tish — email + parol (hozirgi).
+**Ochiq:**
+1. **Asos kod:** production nusxa (`edufocus-code.tgz`, Desktop'da) kerak. Bu repodagi o'yin moduli to'liq emas: yetishmaydi `server/ai`, billing, `config.ai/billing`, `game_results` jadvali migratsiyasi va serverga ulash. Ularni taxmin bilan yozish o'rniga production kodni olish to'g'riroq (aks holda sizdagi ishlayotgan versiya bilan ziddiyat chiqadi).
+2. **Pullik qism:** billing/AI narxi qanday bo'lsin (hozir production kodda bor)? Birinchi versiyada bepul qoldirish mumkin.
