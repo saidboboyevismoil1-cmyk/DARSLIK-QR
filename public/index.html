@@ -1,72 +1,91 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="EduFocus — o'qituvchi darsni 2 bosishda boshlaydi, talaba QR yoki kod bilan qo'shiladi. Jonli dars, testlar, hisobotlar.">
-<meta name="theme-color" content="#070a1c">
-<title>EduFocus — darsga eshik oching</title>
-<link rel="icon" href="/img/icon-192.png">
-<link rel="stylesheet" href="/css/landing-gate.css?v=1">
-<script type="importmap">{"imports":{"three":"/js/vendor/three.module.min.js"}}</script>
-<noscript><style>.scroller{height:auto}.stage{position:relative;height:auto;min-height:100vh}.beat,#gl{display:none}.final{position:relative;opacity:1;pointer-events:auto}.final .wrap{color:#eef2ff}.final .lead,.foot{color:#b9c2e6}</style></noscript>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EduFocus - Dars vaqtida o'quvchilar diqqatini boshqarish platformasi. QR code orqali ishlaydi.">
+  <title>EduFocus — Dars Diqqatini Boshqaring</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
 </head>
 <body>
-<a class="skip" href="#kirish" data-t="skip">Asosiy qismga o'tish</a>
-<header class="top">
-  <a class="brand" href="/" aria-label="EduFocus"><i aria-hidden="true">🎓</i>EduFocus</a>
-  <span class="sp"></span>
-  <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-l="uz" aria-pressed="true">UZ</button>
-    <button type="button" data-l="ru" aria-pressed="false">RU</button>
-    <button type="button" data-l="en" aria-pressed="false">EN</button>
-  </div>
-  <a class="nav-cta" href="/teacher/" data-t="nav">Kirish</a>
-</header>
+  <div class="bg-pattern"></div>
 
-<main>
-<div class="scroller" id="scroller">
-  <div class="stage" id="stage">
-    <canvas id="gl" aria-hidden="true"></canvas>
-    <div class="vignette"></div>
-    <div class="flash" id="flash"></div>
+  <div class="landing">
+    <!-- Navigation -->
+    <nav class="landing-nav">
+      <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <span>EduFocus</span>
+      </div>
+      <div class="nav-actions">
+        <a href="/login.html" class="btn btn-ghost">Kirish</a>
+        <a href="/register.html" class="btn btn-primary">Ro'yxatdan o'tish</a>
+      </div>
+    </nav>
 
-    <section class="beat b-hero" id="b-hero" aria-label="EduFocus">
-      <h1 data-t="hero_h">Dars eshigi ochiladi</h1>
-      <p data-t="hero_p">EduFocus: o'qituvchi darsni 2 bosishda boshlaydi, talaba QR yoki kod bilan qo'shiladi.</p>
-      <div class="hint"><span data-t="hint">Pastga aylantiring</span><i aria-hidden="true"></i></div>
-    </section>
-
-    <section class="beat b-1" id="b-1">
-      <h2 data-t="b1_h">Darsga qo'shilish — bir soniya</h2>
-      <p data-t="b1_p">Talaba telefon kamerasi bilan QR kodni skanerlaydi yoki 6 xonali kodni kiritadi. Ro'yxatdan o'tish shart emas.</p>
-    </section>
-
-    <section class="beat b-2" id="b-2">
-      <h2 data-t="b2_h">O'qituvchi hammasini ko'radi</h2>
-      <p data-t="b2_p">Kim joyida, kim chiqib ketgan — yashil, sariq, qizil. Talaba so'rovlariga bir bosishda javob.</p>
-      <div class="chips"><span class="chip" data-t="c1">Jonli dars</span><span class="chip" data-t="c2">Testlar va materiallar</span><span class="chip" data-t="c3">Davomat va hisobotlar</span></div>
-    </section>
-
-    <section class="beat b-open" id="b-open">
-      <h2 data-t="open_h">Eshik ochildi</h2>
-      <p data-t="open_p">Dars boshlanishiga tayyor. Kirish uchun rolingizni tanlang.</p>
-    </section>
-
-    <section class="final" id="kirish" aria-label="Kirish">
-      <div class="wrap">
-        <h2 data-t="fin_h">Darsga kiring</h2>
-        <p class="lead" data-t="fin_lead">O'qituvchi yoki talaba sifatida davom eting. Uch tilda: o'zbek, rus, ingliz.</p>
-        <div class="roles">
-          <a class="role" href="/teacher/"><div class="ico" aria-hidden="true">👩‍🏫</div><b data-t="r_t">O'qituvchi</b><span data-t="r_t_d">Darsni boshlang, guruhlar, testlar va hisobotlar.</span><br><em data-t="r_t_c">Panelga kirish →</em></a>
-          <a class="role" href="/student.html"><div class="ico" aria-hidden="true">🎒</div><b data-t="r_s">Talaba</b><span data-t="r_s_d">QR yoki kod bilan darsga qo'shiling.</span><br><em data-t="r_s_c">Darsga qo'shilish →</em></a>
+    <!-- Hero -->
+    <section class="landing-hero">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span>✨</span>
+          <span>O'qituvchilar uchun bepul platforma</span>
         </div>
-        <p class="foot"><a href="/privacy-policy" data-t="f_p">Maxfiylik</a><a href="/delete-data" data-t="f_d">Ma'lumotni o'chirish</a></p>
+
+        <h1 class="hero-title">Dars Vaqtida O'quvchilar Diqqatini Boshqaring</h1>
+
+        <p class="hero-subtitle">
+          QR code orqali o'quvchilar telefonini bloklang. Darsga kim qatnashayotganini real-time kuzating. Hech qanday ilova o'rnatish shart emas.
+        </p>
+
+        <div class="hero-actions">
+          <a href="/register.html" class="btn btn-primary btn-lg">
+            <span>🚀</span>
+            Boshlash — Bepul
+          </a>
+          <a href="/app.html" class="btn btn-outline btn-lg" style="border-color: rgba(59, 130, 246, 0.5); color: var(--blue-400)">
+            <span>📲</span>
+            Mobil Ilova (PWA)
+          </a>
+          <a href="#features" class="btn btn-outline btn-lg">
+            <span>📖</span>
+            Qanday ishlaydi?
+          </a>
+        </div>
+
+        <!-- Features -->
+        <div class="hero-features" id="features">
+          <div class="feature-card">
+            <div class="feature-icon">📷</div>
+            <h3 class="feature-title">QR Code Skanerlash</h3>
+            <p class="feature-desc">O'quvchilar telefonni doskadagi QR kodga tutsalar bo'ldi. Hech qanday ilova kerak emas.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3 class="feature-title">Telefon Bloklash</h3>
+            <p class="feature-desc">Skanerlashdan so'ng telefon ekranida bloklash sahifasi ko'rinadi. Ustoz ruxsat berguncha ishlaydi.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">👥</div>
+            <h3 class="feature-title">Real-time Kuzatuv</h3>
+            <p class="feature-desc">Nechta o'quvchi skanerlagan, kim sahifadan chiqgan — hammasini jonli ko'ring.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3 class="feature-title">Ma'lumotlar Yig'ish</h3>
+            <p class="feature-desc">O'quvchi ismi, qurilma modeli, skan vaqti — barcha ma'lumotlar saqlanadi.</p>
+          </div>
+        </div>
       </div>
     </section>
+
+    <!-- Footer -->
+    <footer style="text-align:center; padding: 24px; color: var(--text-muted); font-size: 13px;">
+      © 2026 EduFocus. Barcha huquqlar himoyalangan.
+    </footer>
   </div>
-</div>
-</main>
-<script type="module" src="/js/landing-gate.js?v=1"></script>
 </body>
 </html>
