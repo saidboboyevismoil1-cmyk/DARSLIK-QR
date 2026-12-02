@@ -1,0 +1,414 @@
+==========================================================================
+FOX UCHUN: 100 TA SAVOL-JAVOB VA TAQDIMOT MATNI
+Loyiha: EduFocus / EduPlay (o'qituvchilarga yordam beradigan ta'lim startapi)
+==========================================================================
+
+MUHIM ESLATMALAR (o'qing, keyin tarqating)
+- "Fox" deganda tanlov/jury nomi nazarda tutilgan deb oldim. Nomi boshqa bo'lsa, matndagi "Fox"ni almashtiring.
+- [TO'LDIRING] belgisi: bu raqam yoki fakt menda yo'q. O'zingiz haqiqiy ma'lumotni yozing, o'ylab topilgan raqam aytmang.
+- Huquqiy javoblar YURIST MASLAHATI EMAS. Ular loyihaning pozitsiyasi. Qonunga zid-zid emasligini litsenziyali yurist yozma tasdiqlashi kerak. Matnda "qonunga mos" deb aytilmagan, "yuristlar bilan tekshirilmoqda" deb yozilgan. Yurist xulosasi chiqmaguncha shunday qoldiring.
+- "100% bloklaydi" yoki "telefonni to'liq o'chiradi" degan da'voni hech qachon aytmang. Bu texnik jihatdan to'g'ri emas (ayniqsa iPhone'da).
+
+--------------------------------------------------------------------------
+A. UMUMIY G'OYA (1-10)
+--------------------------------------------------------------------------
+
+1. Savol: Loyihangiz nima haqida?
+   Javob: O'qituvchiga darsni qiziqarli o'tkazishda yordam beradigan ta'lim platformasi. O'qituvchi test va o'yin tuzadi, talabalar telefonida PIN bilan qo'shiladi. Maqsad: talabani darsga qiziqtirish va ta'lim sifatini oshirish.
+
+2. Savol: Asosiy maqsadingiz nima?
+   Javob: Talabalar darsga qiziqsin, o'qituvchi esa vaqtini hujjat va tekshirishga emas, o'qitishga sarflasin. Biz o'qituvchining o'rnini bosmaymiz, unga yordam beramiz.
+
+3. Savol: Kim uchun mo'ljallangan?
+   Javob: Universitet va kollej o'qituvchilari va ularning talabalari. Maktab keyingi bosqichda ko'rib chiqiladi.
+
+4. Savol: Nima uchun aynan shu auditoriya?
+   Javob: Bu yoshdagi talabalarda telefon bilan chalg'ish eng ko'p uchraydi, ayni paytda ular o'yin formatiga tez moslashadi. Ota-ona roziligi masalasi ham kamroq (18 yoshdan kattalar).
+
+5. Savol: Mahsulot qanday ishlaydi, qisqacha?
+   Javob: O'qituvchi ro'yxatdan o'tadi, test tuzadi (yoki namuna testdan boshlaydi), o'yin rejimini tanlaydi. Ekranda 6 xonali PIN chiqadi. Talaba telefonda PIN va taxallusni yozib qo'shiladi. Savollar telefonda chiqadi, natija o'qituvchiga ko'rinadi.
+
+6. Savol: Talaba ro'yxatdan o'tishi kerakmi?
+   Javob: Yo'q. Faqat PIN va taxallus yetarli. Haqiqiy ismni yozish shart emas.
+
+7. Savol: Hozir mahsulot qaysi bosqichda?
+   Javob: Ishlaydigan MVP bor: ro'yxatdan o'tish, test tuzish, 4 ta o'yin rejimi (klassik, blits, boss, jamoaviy), natijalar, uch til (o'zbek, rus, ingliz). Avtomatik testlar o'tadi. Haqiqiy darsda keng sinov hali o'tkazilmagan [TO'LDIRING: pilot natijalari bo'lsa yozing].
+
+8. Savol: Nima uchun "EduPlay" deb nomladingiz?
+   Javob: "Edu" - ta'lim, "Play" - o'yin. Nomning o'zi g'oyani aytadi: o'yin orqali o'rganish.
+
+9. Savol: EduFocus va EduPlay o'rtasida farq nima?
+   Javob: EduFocus - dars paytida diqqatni jamlashga qaratilgan yo'nalish. EduPlay - o'yin va testlar orqali qiziqtirishga qaratilgan alohida mahsulot. EduPlay'da dars bloklash, davomat kabi funksiyalar yo'q.
+
+10. Savol: Bir jumlada: nima beramiz?
+    Javob: "O'qituvchi 30 soniyada birinchi o'yinini boshlaydi, talabalar esa dars davomida telefonlaridan o'rganish uchun foydalanadi".
+
+--------------------------------------------------------------------------
+B. MUAMMO VA BOZOR (11-20)
+--------------------------------------------------------------------------
+
+11. Savol: Qanday muammoni hal qilasiz?
+    Javob: Darsda talabalar qiziqmaydi, telefon chalg'itadi, o'qituvchi esa bilimni tekshirishga ko'p vaqt sarflaydi. Biz telefonni "dushman" emas, o'rganish vositasiga aylantiramiz.
+
+12. Savol: Muammo haqiqiymi? Dalil bormi?
+    Javob: [TO'LDIRING: o'z so'rovingiz, o'qituvchilar bilan suhbatlar, ishonchli manba]. Dalil bo'lmasa, "so'rov o'tkazmoqdamiz" deb ayting va uydirma statistika keltirmang.
+
+13. Savol: Bozor hajmi qancha?
+    Javob: [TO'LDIRING: O'zbekistondagi universitet va kollejlar, o'qituvchilar soni rasmiy statistikadan]. Raqamni manbasi bilan ayting.
+
+14. Savol: Birinchi mijozlaringiz kim bo'ladi?
+    Javob: Alohida o'qituvchilar. Ular uchun bepul boshlash oson, keyin kafedra va universitet darajasiga chiqamiz.
+
+15. Savol: Nima uchun o'qituvchi sizni tanlaydi?
+    Javob: 30 soniyada birinchi o'yin, o'zbek tilida to'liq interfeys, talabaga ro'yxatdan o'tish shart emas, telefon xotirasi kam bo'lsa ham brauzerda ishlaydi.
+
+16. Savol: Talabaga nima foyda?
+    Javob: Dars zerikarli bo'lmaydi, javob berish uchun sharmandalik yo'q (taxallus bilan), natijani darhol ko'radi.
+
+17. Savol: O'qituvchi texnologiyani bilmasa-chi?
+    Javob: Shuning uchun asosiy ekranda bitta katta tugma bor va savollarni oddiy matn qilib yozib yuborish mumkin. Murakkab sozlamalar yashirin.
+
+18. Savol: Internet sekin bo'lgan auditoriyada ishlaydimi?
+    Javob: Sahifa yengil, lekin internet butunlay bo'lmasa ishlamaydi. Oflayn rejim reja bosqichida, hozir yo'q [TO'LDIRING agar boshqacha bo'lsa].
+
+19. Savol: Bu bozorda talab bormi?
+    Javob: Dunyoda o'yin asosidagi testlar ommalashgan. Mahalliy tilda va mahalliy ehtiyojga mos yechim kam. Aniq o'zbek bozori bo'yicha ma'lumot to'plamoqdamiz [TO'LDIRING].
+
+20. Savol: Nega hozir?
+    Javob: Talabalarning ko'pi smartfonga ega, o'qituvchilar raqamli vositalarga ochiq. Mahalliy yechim esa hali kam.
+
+--------------------------------------------------------------------------
+C. MAHSULOT (21-35)
+--------------------------------------------------------------------------
+
+21. Savol: Qaysi o'yin rejimlari bor?
+    Javob: Klassik (tezlik uchun ball), Blits (5 ta tez savol), Boss (butun sinf birga bossga qarshi), Jamoaviy (2-3 jamoa). Keyingi rejalar: Poyga, Xazina, Qal'a himoyasi, uy vazifasi rejimi.
+
+22. Savol: Qanday savol turlari bor?
+    Javob: Bitta to'g'ri javob, bir nechta to'g'ri javob, to'g'ri/noto'g'ri, qisqa matnli javob.
+
+23. Savol: Ball qanday hisoblanadi?
+    Javob: To'g'ri javob uchun 500 dan 1000 gacha, tezlikka qarab, ketma-ket to'g'ri javoblar uchun qo'shimcha bonus.
+
+24. Savol: Talaba qanday qo'shiladi?
+    Javob: Saytga kirib PIN yozadi (6 raqam), taxallus kiritadi. Avatar tanlash ixtiyoriy. QR kod orqali ham mumkin [TO'LDIRING agar yoqilgan bo'lsa].
+
+25. Savol: Test tuzish qanchalik oson?
+    Javob: Uch yo'l: namuna testdan boshlash, savollarni matn qilib joylashtirish (to'g'ri javob oldiga * qo'yiladi) yoki qo'lda tahrirlash.
+
+26. Savol: Natijalarni ko'rish mumkinmi?
+    Javob: Ha, o'yin tugagach o'qituvchi natijalar ro'yxatini ko'radi va CSV ko'rinishida yuklab oladi.
+
+27. Savol: Qaysi tillar bor?
+    Javob: O'zbek, rus, ingliz. Tillar avtomatik tekshiriladi, tarjimasiz so'z qolmasligi uchun test bor.
+
+28. Savol: Qaysi qurilmalarda ishlaydi?
+    Javob: Brauzer orqali telefon va kompyuterda. Alohida ilova yuklash shart emas.
+
+29. Savol: Mobil ilova bormi?
+    Javob: Hozircha yo'q. Ilova rejada. Oldingi bosqichda Android va iOS ilovasi tayyorlangan edi, lekin u yangi loyiha uchun qayta yoziladi.
+
+30. Savol: Sun'iy intellekt ishlatilganmi?
+    Javob: Hozir yo'q. Savollarni AI bilan avtomatik tuzish keyingi bosqichda rejalashtirilgan.
+
+31. Savol: Qanday himoya qilingan?
+    Javob: Parollar bcrypt bilan saqlanadi, kirishga urinishlar cheklanadi, o'qituvchi faqat o'z testlarini ko'radi.
+
+32. Savol: Bir vaqtda necha talaba qatnasha oladi?
+    Javob: Yuklama sinovi o'tkazilmagan. Aniq raqam aytmang [TO'LDIRING: sinovdan keyin].
+
+33. Savol: Aldash (cheating) holati bo'ladimi?
+    Javob: Test onlayn bo'lgani uchun to'liq oldini olib bo'lmaydi. Mahsulot imtihon uchun emas, qiziqtirish va mashq uchun mo'ljallangan.
+
+34. Savol: O'qituvchi hisobini o'chirsa, ma'lumot nima bo'ladi?
+    Javob: Hisobni parol bilan o'chirsa, testlari va natijalari ham o'chiriladi. Bu testlarda tekshirilgan.
+
+35. Savol: Kod ochiqmi?
+    Javob: Hozir yopiq, xususiy repoda.
+
+--------------------------------------------------------------------------
+D. HUQUQIY MASALALAR (36-55)
+--------------------------------------------------------------------------
+
+36. Savol: Talabaning telefonini bloklash huquqiy jihatdan to'g'rimi?
+    Javob: Bu savolga biz hozir "ha, qonuniy" deb javob bermaymiz. Pozitsiyamiz: (1) biz telefonni majburan qo'lga olmaymiz va masofadan "o'chirmaymiz"; (2) har qanday cheklov faqat talabaning o'z roziligi va ta'lim muassasasi qoidalari asosida bo'lishi kerak; (3) bu masala yuristlar bilan maslahatlashilmoqda. Yozma yurist xulosasi chiqmaguncha bu funksiyani tijoriy sotmaymiz.
+
+37. Savol: Yuristlar "qonunga zid" desa nima qilasiz?
+    Javob: Bloklash funksiyasini olib tashlaymiz yoki faqat ixtiyoriy "diqqat rejimi" qilib qoldiramiz. Bizning asosiy maqsadimiz telefonni bloklash emas, talabalarni darsga qiziqtirish va ta'lim sifatini oshirish. O'yin va testlar (EduPlay) bloklashsiz ham maqsadga xizmat qiladi, shuning uchun biznes unga bog'liq emas.
+
+38. Savol: Nima uchun EduPlay'da bloklash umuman yo'q?
+    Javob: Qiziqish majburlash bilan emas, jalb qilish bilan paydo bo'ladi. Shuningdek, huquqiy xavfni kamaytiramiz.
+
+39. Savol: Talabaning roziligi qanday olinadi?
+    Javob: EduPlay'da talaba o'zi PIN kiritib qo'shiladi, ya'ni ixtiyoriy. Diqqat rejimi qaytadan ishga tushirilsa, aniq rozilik oynasi bo'ladi [TO'LDIRING: yuristlar bilan kelishilgan shakl].
+
+40. Savol: Voyaga yetmaganlar (maktab) bo'lsa-chi?
+    Javob: Hozirgi maqsadli auditoriya universitet va kollej. Maktabga o'tishdan oldin ota-ona roziligi va alohida huquqiy tekshiruv talab qilinadi.
+
+41. Savol: Qaysi qonunlarga amal qilasiz?
+    Javob: O'zbekistonning "Shaxsga doir ma'lumotlar to'g'risida"gi va "Ta'lim to'g'risida"gi qonunlari va tegishli normativ hujjatlar. Aniq moddalar va talablarni yurist tasdiqlaydi [TO'LDIRING].
+
+42. Savol: Shaxsga doir ma'lumotlarni qanday yig'asiz?
+    Javob: Talabadan faqat taxallus va javoblari. O'qituvchidan ism, email va parol (xeshlangan). Reklama kuzatuvchilari yo'q.
+
+43. Savol: Uchinchi tomon analitikasi ishlatiladimi?
+    Javob: Yo'q. Reklama yoki tahlil SDK'lari ulanmagan.
+
+44. Savol: Ma'lumotlar qayerda saqlanadi?
+    Javob: Hozir serverning o'zida (SQLite). Ma'lumotlar saqlanadigan mamlakat va server joyi qonun talablariga mosligi yuristlar bilan tekshiriladi [TO'LDIRING].
+
+45. Savol: Maxfiylik siyosati bormi?
+    Javob: Bor, saytda maxfiylik sahifasi mavjud. Yurist ko'rib chiqishi kerak.
+
+46. Savol: Foydalanuvchi o'z ma'lumotini o'chira oladimi?
+    Javob: O'qituvchi hisobini parol bilan o'chira oladi. Talaba hisobi yo'q, shuning uchun saqlanadigan shaxsiy ma'lumot minimal.
+
+47. Savol: Bola yoki talaba rasmini yoki joylashuvini olasizmi?
+    Javob: Yo'q.
+
+48. Savol: Mualliflik huquqi: savollarni o'qituvchi darslikdan olsa-chi?
+    Javob: Test mazmuni uchun o'qituvchi javobgar. Foydalanish shartlarida buni aniq yozamiz. Biz darslik matnini o'zimiz joylamaymiz.
+
+49. Savol: "Darslik QR" nomi bilan bog'liq muammo bormi?
+    Javob: Bu ichki loyiha nomi, yangi mahsulot EduPlay deb nomlanadi. Tovar belgisini tekshirish va ro'yxatdan o'tkazish rejada [TO'LDIRING].
+
+50. Savol: Foydalanish shartlari bormi?
+    Javob: Qoralama kerak. Yurist tayyorlashi lozim [TO'LDIRING].
+
+51. Savol: Universitet bilan shartnoma qanday bo'ladi?
+    Javob: Universitet o'quv jarayonida foydalanish uchun ruxsat beradi. Shartnoma shakli yurist bilan tuziladi [TO'LDIRING].
+
+52. Savol: Natijalar baholashga ta'sir qiladimi?
+    Javob: Biz baho qo'ymaymiz. Natijalar o'qituvchi uchun yordamchi ma'lumot. Rasmiy baho qo'yish o'qituvchi va muassasa vakolatida.
+
+53. Savol: To'lov va soliq tomoni?
+    Javob: To'lovli tarif hali ishga tushmagan. To'lov tizimi (merchant) bilan shartnoma va soliq tartibi yurist/buxgalter bilan hal etiladi [TO'LDIRING].
+
+54. Savol: Qonun bo'yicha biz telefonni bloklay olmasak, nega bu haqda gapiryapsiz?
+    Javob: Chunki jury bu savolni berishi mumkin va biz halol javob berishni xohlaymiz. Biz hech narsani yashirmaymiz: bu masala hal etilmaguncha bloklashni mahsulotning asosi qilmaymiz.
+
+55. Savol: Yurist bilan qachon uchrashasiz?
+    Javob: [TO'LDIRING: sana]. Natijasini yozma xulosa ko'rinishida olamiz va shu xulosaga qarab qaror qilamiz.
+
+--------------------------------------------------------------------------
+E. XAVFSIZLIK VA ISHONCH (56-65)
+--------------------------------------------------------------------------
+
+56. Savol: Parollar qanday saqlanadi?
+    Javob: Xeshlangan (bcrypt), ochiq ko'rinishda emas.
+
+57. Savol: Hisobga zo'rlab kirishdan himoya bormi?
+    Javob: Ha, urinishlar soni cheklangan.
+
+58. Savol: Sizda sızıntı bo'lsa nima bo'ladi?
+    Javob: Saqlanadigan ma'lumot kam (taxallus, javoblar, o'qituvchi emaili). Hodisa bo'lsa foydalanuvchilarni xabardor qilish tartibi yozilishi kerak [TO'LDIRING].
+
+59. Savol: Talaba noo'rin taxallus yozsa-chi?
+    Javob: O'qituvchi o'yinni boshqaradi va talabani chiqarib yuborish imkoni qo'shilishi rejada [TO'LDIRING: hozirgi holatga qarab].
+
+60. Savol: Begona odam PIN'ni topib qo'shilib ketsa-chi?
+    Javob: PIN 6 xonali va o'yin bilan birga tugaydi. O'qituvchi o'yinni istalgan paytda tugatadi. Qo'shimcha himoya (parol/tasdiq) rejada.
+
+61. Savol: Server ishdan chiqsa-chi?
+    Javob: Zaxira nusxa (backup) va qayta ishga tushirish tartibi hujjatlashtirilgan.
+
+62. Savol: Xavfsizlik sinovi o'tkazganmisiz?
+    Javob: Avtomatik testlar bor. Mustaqil xavfsizlik auditi hali o'tkazilmagan, keyingi bosqichda rejalashtirilgan.
+
+63. Savol: Sayt HTTPS bilanmi?
+    Javob: Tijoriy joylashtirishda HTTPS majburiy. Lokal sinovda esa shart emas.
+
+64. Savol: Bolalar uchun kontent filtri bormi?
+    Javob: Kontentni o'qituvchi yaratadi. Avtomatik filtr hali yo'q.
+
+65. Savol: Ishonchni qanday qozonasiz?
+    Javob: Shaffoflik: nima yig'ishimizni, nima yig'maslikni ochiq yozamiz. "100% himoya" kabi bo'rttirilgan va'dalar bermaymiz.
+
+--------------------------------------------------------------------------
+F. BIZNES MODEL (66-80)
+--------------------------------------------------------------------------
+
+66. Savol: Qanday pul topasiz?
+    Javob: Reja: o'qituvchi uchun bepul asosiy tarif, kengaytirilgan imkoniyatlar (ko'p talaba, hisobotlar, kafedra paketi) to'lovli. Aniq narxlar hali belgilanmagan [TO'LDIRING].
+
+67. Savol: Narx qancha bo'ladi?
+    Javob: [TO'LDIRING: so'rov va raqobatchilar narxi asosida]. Uydirma narx aytmang.
+
+68. Savol: To'lov tizimi qachon ishga tushadi?
+    Javob: Merchant (Payme/Click kabi) bilan shartnoma imzolangandan keyin. Hozir to'lov qurilmagan.
+
+69. Savol: Bepul tarifda nima bor?
+    Javob: [TO'LDIRING: qaror qiling]. Taklif: cheklangan talaba soni va asosiy rejimlar.
+
+70. Savol: Mijoz jalb qilish xarajati qancha?
+    Javob: Hozir o'lchanmagan. Birinchi kanal: o'qituvchilar orasida og'zaki tavsiya va universitetlar bilan pilot.
+
+71. Savol: Daromadga qachon chiqasiz?
+    Javob: [TO'LDIRING: real jadval]. Hozircha tushum yo'q.
+
+72. Savol: Xarajatlaringiz nimalardan iborat?
+    Javob: Server, domen, to'lov komissiyasi, rivojlantirish va yuridik xizmatlar [TO'LDIRING: raqamlar].
+
+73. Savol: Investitsiya kerakmi?
+    Javob: [TO'LDIRING: summa va nimaga ketishini aniq yozing: pilot, yurist, mobil ilova, marketing].
+
+74. Savol: Universitetlarga qanday sotasiz?
+    Javob: Kafedra yoki universitet bo'yicha yillik obuna. Avval bepul pilot.
+
+75. Savol: Reklama bilan pul topasizmi?
+    Javob: Yo'q. Ta'lim muhitida reklama va kuzatuvchilar bo'lmasligi bizning pozitsiyamiz.
+
+76. Savol: Daromadning asosiy xavfi nima?
+    Javob: O'qituvchilar bepul vositalardan o'tmasligi. Shuning uchun qiymatni mahalliy til, soddalik va kafedra darajasidagi hisobotlar bilan oshiramiz.
+
+77. Savol: Hamkorlar bormi?
+    Javob: [TO'LDIRING: bor bo'lsa yozing, yo'q bo'lsa "izlamoqdamiz" deng].
+
+78. Savol: Mukofot yoki grant olganmisiz?
+    Javob: [TO'LDIRING].
+
+79. Savol: Birinchi yilda maqsadingiz?
+    Javob: [TO'LDIRING: o'qituvchilar soni, pilot universitetlar soni]. Real, o'lchanadigan maqsad yozing.
+
+80. Savol: Muvaffaqiyat ko'rsatkichingiz nima?
+    Javob: Faol o'qituvchilar soni, bir o'qituvchining oyiga o'tkazgan o'yinlari soni, talabalarning savol-javobda ishtiroki, o'qituvchilarning qaytib kelishi.
+
+--------------------------------------------------------------------------
+G. RAQOBAT (81-88)
+--------------------------------------------------------------------------
+
+81. Savol: Kahoot bor-ku, nima farqingiz?
+    Javob: Kahoot kuchli va mashhur. Bizning farqimiz: o'zbek tilida to'liq interfeys, O'zbekiston universitet-kollej ehtiyojiga moslik, 30 soniyada boshlash va narx siyosati [TO'LDIRING]. Kahoot'dan yaxshiman demaymiz.
+
+82. Savol: Quizizz, Blooket, Mentimeter bilan-chi?
+    Javob: Ular ham kuchli. Biz mahalliy bozorga va oddiylikka e'tibor beramiz. Aniq funksiyalar taqqoslash jadvali bilan tayyorlanadi [TO'LDIRING].
+
+83. Savol: Katta kompaniya xuddi shuni qilsa-chi?
+    Javob: Mahalliy bozorni, o'qituvchilar bilan aloqani va til/madaniyatni bilish bizning ustunligimiz. Bu xavf haqiqiy va biz uni inkor etmaymiz.
+
+84. Savol: Sizning "mudofaa" (moat) qaerda?
+    Javob: Hozircha kuchli moat yo'q. Moat o'qituvchilar bazasi, tayyor test kutubxonasi va universitet bilan hamkorlikda shakllanadi.
+
+85. Savol: Nega o'qituvchi Kahoot'dan sizga o'tadi?
+    Javob: Ba'zilari o'tmaydi, bu normal. Biz o'zbek tilida, mahalliy savol bankida va soddalikda ustunlik qilamiz.
+
+86. Savol: Talabalar allaqachon Kahoot'ni biladi-ku?
+    Javob: Ha, shuning uchun ularga o'rgatish shart emas, PIN bilan kirish tanish. Bu bizning foydamizga.
+
+87. Savol: Bepul raqobatchilar bo'lsa, qanday pul topasiz?
+    Javob: Asosiy funksiya bepul, to'lov ko'p talaba, hisobotlar va kafedra uchun. Bepul bo'lmagan yagona narsa ko'proq qiymat.
+
+88. Savol: Raqobatchilardan nimani o'rgandingiz?
+    Javob: O'yin dinamikasi, sodda kirish va tezkor boshlash eng muhim ekani.
+
+--------------------------------------------------------------------------
+H. JAMOA, TEXNOLOGIYA VA REJALAR (89-100)
+--------------------------------------------------------------------------
+
+89. Savol: Jamoangiz kimlardan iborat?
+    Javob: [TO'LDIRING: ism, rol, tajriba].
+
+90. Savol: Texnologiya steki qanday?
+    Javob: Node.js, Express, Socket.IO (real vaqt), SQLite, oddiy veb texnologiyalar. Telefon va kompyuterda brauzerda ishlaydi.
+
+91. Savol: Masshtablash mumkinmi?
+    Javob: Hozirgi arxitektura kichik va o'rta yuklama uchun. Ko'p foydalanuvchi bo'lsa, ma'lumotlar bazasini ko'chirish va serverlarni ko'paytirish kerak. Yuklama sinovi hali o'tkazilmagan.
+
+92. Savol: Keyingi 3 oyda nima qilasiz?
+    Javob: Haqiqiy darslarda pilot, yurist xulosasi, Poyga va Xazina rejimlari, parolni tiklash.
+
+93. Savol: Keyingi 12 oyda?
+    Javob: To'lov tizimi, mobil ilova, AI bilan savol tuzish, universitet pilotlari [TO'LDIRING].
+
+94. Savol: Eng katta xavf nima?
+    Javob: (1) O'qituvchilar odatini o'zgartirmasligi; (2) raqobat; (3) huquqiy masalalar. Biz birinchi xavfni soddalik bilan, uchinchisini yurist bilan kamaytiramiz.
+
+95. Savol: Nima uchun siz muvaffaqiyatli bo'lasiz?
+    Javob: Chunki o'qituvchilar bilan ishlaymiz, ularning vaqtini tejaymiz va mahsulotni real ehtiyojga qarab sozlaymiz. Kafolat bermaymiz, lekin yo'nalishimiz aniq.
+
+96. Savol: Eng katta xatongiz nima bo'lgan?
+    Javob: [TO'LDIRING: halol javob]. Misol: avval ikki yo'nalishni (bloklash va o'yin) aralashtirib yuborgan edik, endi ularni ajratdik.
+
+97. Savol: O'zbekistondan tashqariga chiqasizmi?
+    Javob: Avval mahalliy bozorni egallaymiz. Markaziy Osiyo mamlakatlari keyingi qadam bo'lishi mumkin.
+
+98. Savol: Sizga Fox'dan nima kerak?
+    Javob: [TO'LDIRING: pilot uchun auditoriya, mentorlik, yuridik yordam, grant].
+
+99. Savol: Mahsulotni bugun ko'rsata olasizmi?
+    Javob: Ha. Landingda PIN kiriting, o'qituvchi tarafida "Namuna test bilan sinash"ni bosing, o'yin bir bosishda tayyor bo'ladi.
+
+100. Savol: Yakuniy so'z: nega sizga ishonish kerak?
+     Javob: Chunki biz bo'rttirmaymiz. Ishlaydigan mahsulot bor, kamchiliklarni (yuridik, yuklama sinovi, bozor raqamlari) ochiq aytamiz va ularni bartaraf etish rejasi bor.
+
+==========================================================================
+TAQDIMOT MATNI (taxminan 5-6 daqiqa, 12 slayd)
+==========================================================================
+
+SLAYD 1. SARLAVHA
+Ekranda: EduPlay - o'qituvchi uchun o'yin va test platformasi. Shiori: "Dars qiziqarli bo'lsin."
+Aytiladigan matn: "Assalomu alaykum. Biz o'qituvchilarga darsni qiziqarli o'tkazishda yordam beradigan EduPlay loyihasini taqdim etamiz."
+
+SLAYD 2. MUAMMO
+Ekranda: Talabalar darsda zerikadi, telefon chalg'itadi, o'qituvchi tekshirishga vaqt sarflaydi.
+Aytiladigan matn: "Ko'p auditoriyalarda talabalar telefonda, o'qituvchi esa ularni darsga qaytarish uchun kuch sarflaydi. [TO'LDIRING: o'z so'rovingiz natijasi]."
+
+SLAYD 3. YECHIM
+Ekranda: Telefonni dushman emas, o'rganish vositasiga aylantiramiz.
+Aytiladigan matn: "Biz telefonni bloklamaymiz, uni darsga jalb qilamiz. O'qituvchi test va o'yin tuzadi, talaba o'z telefonida qo'shiladi."
+
+SLAYD 4. QANDAY ISHLAYDI (3 qadam)
+Ekranda: 1) Test tuzing 2) PIN ko'rsating 3) Talabalar o'ynaydi.
+Aytiladigan matn: "Birinchi o'yin 30 soniyada tayyor bo'ladi. Talaba ro'yxatdan o'tmaydi, faqat PIN va taxallus yozadi."
+
+SLAYD 5. DEMO
+Ekranda: Ishlayotgan mahsulotdan 2 ta skrinshot yoki jonli demo.
+Aytiladigan matn: "Endi mahsulotni ko'rsataman." (Demo: landing, "Namuna test bilan sinash", talaba telefonida qo'shilish, javob, podium.)
+
+SLAYD 6. O'YIN REJIMLARI
+Ekranda: Klassik, Blits, Boss, Jamoaviy. Keyingi: Poyga, Xazina, Qal'a himoyasi.
+Aytiladigan matn: "O'qituvchi dars maqsadiga qarab rejimni tanlaydi. Har bir rejim talabani turlicha jalb qiladi."
+
+SLAYD 7. O'QITUVCHIGA FOYDA
+Ekranda: Vaqt tejash, natijalar, matndan test tuzish, uch til.
+Aytiladigan matn: "Savollarni matn qilib joylashtirsa bo'ladi. O'yindan keyin natijalar ro'yxati tayyor. Vaqt o'qitishga qoladi."
+
+SLAYD 8. HUQUQIY VA MAXFIYLIK POZITSIYASI
+Ekranda: Majburlash yo'q. Minimal ma'lumot. Reklama kuzatuvchilari yo'q. Yurist bilan tekshiruv.
+Aytiladigan matn: "Biz telefonni majburan bloklamaymiz. Cheklovlar faqat rozilik va muassasa qoidalari asosida va yuristlar xulosasidan keyin bo'ladi. Yurist 'mumkin emas' desa, bu funksiyani qoldirmaymiz: asosiy maqsadimiz talabani darsga qiziqtirish va ta'lim sifatini oshirish, va bunga o'yin va testlar xizmat qiladi."
+
+SLAYD 9. BOZOR VA RAQOBAT
+Ekranda: Kahoot, Quizizz va boshqalar. Biz: o'zbek tili, mahalliy ehtiyoj, sodda start.
+Aytiladigan matn: "Dunyoda bunday vositalar bor va ular yaxshi. Biz mahalliy tilda, mahalliy muhitga moslangan yechim taklif qilamiz. [TO'LDIRING: bozor hajmi raqamlari manbasi bilan]."
+
+SLAYD 10. BIZNES MODEL
+Ekranda: Bepul asosiy tarif, to'lovli kengaytma, kafedra/universitet obunasi.
+Aytiladigan matn: "Boshlash bepul. Ko'proq talaba, hisobotlar va kafedra paketi to'lovli. Narxlar pilotdan keyin belgilanadi."
+
+SLAYD 11. HOLAT VA REJA
+Ekranda: Hozir: ishlaydigan MVP, avtomatik testlar. Keyin: pilot, yurist xulosasi, yangi rejimlar, to'lov, mobil ilova.
+Aytiladigan matn: "Mahsulot ishlayapti va sinovdan o'tgan. Haqiqiy dars pilotini boshlash va yuridik xulosani olish navbatdagi qadam."
+
+SLAYD 12. JAMOA VA SO'ROV
+Ekranda: Jamoa [TO'LDIRING]. Bizga kerak: [TO'LDIRING: pilot auditoriya, mentor, yuridik yordam].
+Aytiladigan matn: "Rahmat. Savollaringizga javob berishga tayyormiz."
+
+--------------------------------------------------------------------------
+QISQA PITCH (2 daqiqa, ovoz chiqarib o'qish uchun)
+--------------------------------------------------------------------------
+"Assalomu alaykum. Tasavvur qiling: dars, 30 ta talaba va ularning ko'pi telefonda. O'qituvchi esa ularni darsga qaytarishga urinadi.
+Biz telefonni dushman deb ko'rmaymiz. Biz uni o'rganish vositasiga aylantiramiz.
+EduPlay - o'qituvchi uchun o'yin va test platformasi. O'qituvchi 30 soniyada birinchi o'yinini boshlaydi. Ekranda PIN chiqadi, talabalar telefonda uni yozib qo'shiladi. Ro'yxatdan o'tish shart emas.
+Savollar telefonda chiqadi, talabalar tezlik va to'g'rilik uchun ball to'playdi. Dars oxirida o'qituvchi natijalarni ko'radi.
+Mahsulot ishlaydi: to'rtta o'yin rejimi, uch til, avtomatik testlardan o'tgan.
+Biz talabalarning telefonini majburan bloklamaymiz. Bu masalani yuristlar bilan ko'rib chiqmoqdamiz va ularning xulosasisiz bunday funksiyani sotmaymiz. Bizning asosiy maqsadimiz - talabalarni darsga qiziqtirish va ta'lim sifatini oshirish, o'qituvchilarga yordam berish.
+Keyingi qadam - haqiqiy darslarda pilot va yuridik xulosa. Rahmat."
+
+==========================================================================
+OXIRGI TEKSHIRUV RO'YXATI (taqdimotdan oldin)
+==========================================================================
+[ ] Barcha [TO'LDIRING] joylari real ma'lumot bilan to'ldirildi yoki o'chirildi.
+[ ] Yuristdan yozma xulosa olindi (ayniqsa bloklash va shaxsga doir ma'lumotlar bo'yicha).
+[ ] Demo oldindan sinab ko'rildi, internet zaxira variant bor (skrinshotlar).
+[ ] Taqdimotda "100% bloklaydi", "to'liq himoya" kabi iboralar yo'q.
+[ ] Raqobatchilar haqida nohaq gap aytilmadi.
